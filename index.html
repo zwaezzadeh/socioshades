@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Socioshades | سواد اجتماعی</title>
+  <meta name="description" content="فضایی دیجیتال برای کشف و فهم جامعه‌شناختی زندگی روزمره.">
+  <meta name="theme-color" content="#2F5F96">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="سوشیوشیدز">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#main">رفتن به محتوا</a>
+
+  <!-- حالت توسعه: فقط روی کامپیوتر خودت (localhost) دیده می‌شود -->
+  <div id="dev-bar" hidden></div>
+
+  <header class="top" id="top">
+    <a class="brand" href="#/" aria-label="Socioshades، صفحه‌ی اصلی">
+      <img src="./icons/icon-192.png" width="36" height="36" alt="" class="brand-mark">
+      <span class="brand-name">Socioshades</span>
+    </a>
+    <a class="icon-btn" href="#/search" aria-label="جستجو" id="search-btn"></a>
+  </header>
+
+  <main id="main" class="view" tabindex="-1" aria-live="polite">
+    <div class="loading" role="status">در حال بارگذاری…</div>
+  </main>
+
+  <nav class="tabs" id="tabs" aria-label="بخش‌های اصلی"></nav>
+
+  <!-- نوار نسخه‌ی جدید -->
+  <div id="update-bar" class="update-bar" role="status" hidden>
+    <span>نسخه‌ی جدید آماده است</span>
+    <button type="button" id="update-btn">به‌روزرسانی</button>
+  </div>
+
+  <noscript><p class="noscript">برای استفاده از این اپ، جاوااسکریپت باید فعال باشد.</p></noscript>
+
+  <script src="./validate.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
