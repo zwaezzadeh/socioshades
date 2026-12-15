@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "src-marx-1844",
+      "type": "book",
+      "authors": [
+        "Karl Marx"
+      ],
+      "title": "Ökonomisch-philosophische Manuskripte aus dem Jahre 1844",
+      "title_en": "Economic and Philosophic Manuscripts of 1844",
+      "year_written": 1844,
+      "year_first_published": 1932,
+      "todo": "مشخصات ترجمه‌ی فارسی (مترجم، ناشر، ویراست، شابک) را تکمیل کن."
+    },
+    {
+      "id": "src-marx-engels-1848",
+      "type": "book",
+      "authors": [
+        "Karl Marx",
+        "Friedrich Engels"
+      ],
+      "title": "Manifest der Kommunistischen Partei",
+      "title_en": "Manifesto of the Communist Party",
+      "year_first_published": 1848,
+      "todo": "مشخصات ترجمه‌ی فارسی را تکمیل کن."
+    },
+    {
+      "id": "src-marx-1867",
+      "type": "book",
+      "authors": [
+        "Karl Marx"
+      ],
+      "title": "Das Kapital: Kritik der politischen Ökonomie, Band 1",
+      "title_en": "Capital: A Critique of Political Economy, Volume I",
+      "year_first_published": 1867,
+      "todo": "مشخصات ترجمه‌ی فارسی را تکمیل کن."
+    },
+    {
+      "id": "src-durkheim-1893",
+      "type": "book",
+      "authors": [
+        "Émile Durkheim"
+      ],
+      "title": "De la division du travail social",
+      "title_en": "The Division of Labour in Society",
+      "year_first_published": 1893,
+      "todo": "مشخصات ترجمه‌ی فارسی را تکمیل کن."
+    },
+    {
+      "id": "src-durkheim-1895",
+      "type": "book",
+      "authors": [
+        "Émile Durkheim"
+      ],
+      "title": "Les règles de la méthode sociologique",
+      "title_en": "The Rules of Sociological Method",
+      "year_first_published": 1895,
+      "todo": "مشخصات ترجمه‌ی فارسی را تکمیل کن."
+    },
+    {
+      "id": "src-durkheim-1897",
+      "type": "book",
+      "authors": [
+        "Émile Durkheim"
+      ],
+      "title": "Le suicide: étude de sociologie",
+      "title_en": "Suicide: A Study in Sociology",
+      "year_first_published": 1897,
+      "todo": "مشخصات ترجمه‌ی فارسی را تکمیل کن."
+    },
+    {
+      "id": "src-bourdieu-1979",
+      "type": "book",
+      "authors": [
+        "Pierre Bourdieu"
+      ],
+      "title": "La distinction: critique sociale du jugement",
+      "title_en": "Distinction: A Social Critique of the Judgement of Taste",
+      "year_first_published": 1979,
+      "todo": "مشخصات ترجمه‌ی فارسی را تکمیل کن."
+    },
+    {
+      "id": "src-bourdieu-passeron-1970",
+      "type": "book",
+      "authors": [
+        "Pierre Bourdieu",
+        "Jean-Claude Passeron"
+      ],
+      "title": "La reproduction: éléments pour une théorie du système d'enseignement",
+      "title_en": "Reproduction in Education, Society and Culture",
+      "year_first_published": 1970,
+      "todo": "مشخصات ترجمه‌ی فارسی را تکمیل کن."
+    },
+    {
+      "id": "src-bourdieu-1986",
+      "type": "chapter",
+      "authors": [
+        "Pierre Bourdieu"
+      ],
+      "title": "The Forms of Capital",
+      "container": "Handbook of Theory and Research for the Sociology of Education",
+      "editors": [
+        "John G. Richardson"
+      ],
+      "publisher": "Greenwood Press",
+      "year_first_published": 1986,
+      "pages": "241–258"
+    }
+  ]
+}
